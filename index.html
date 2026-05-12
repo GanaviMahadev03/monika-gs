@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monika GS - Professional Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio of Monika GS. Explore my projects, education, and certifications.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">GM<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#education" class="nav-item">Education</a>
+                <a href="#certification" class="nav-item">Certifications</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-links">
+            <a href="#home" class="mobile-item">Home</a>
+            <a href="#about" class="mobile-item">About</a>
+            <a href="#projects" class="mobile-item">Projects</a>
+            <a href="#education" class="mobile-item">Education</a>
+            <a href="#certification" class="mobile-item">Certifications</a>
+            <a href="#contact" class="mobile-item">Contact</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="page-section active-section">
+            <div class="hero-container">
+                <div class="hero-content fade-up">
+                    <h2 class="greeting">Hello, I'm</h2>
+                    <h1 class="name">Monika GS</h1>
+                    <h3 class="title">Professional Developer & Designer</h3>
+                    <p class="bio-short">
+                        I build beautiful, responsive, and high-performance applications.
+                        Passionate about creating engaging digital experiences.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="resume.pdf" download="Monika_GS_Resume.pdf" class="btn btn-primary">
+                            <span class="material-symbols-outlined">download</span> Download Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-container fade-up delay-1">
+                    <div class="image-wrapper">
+                        <img src="profile-photo.jpg" alt="Monika GS" class="profile-img">
+                        <div class="image-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="page-section">
+            <div class="section-container">
+                <h2 class="section-title fade-up">About Me<span class="dot">.</span></h2>
+                <div class="about-content">
+                    <div class="about-text fade-up delay-1">
+                        <p>I am a dedicated professional with a passion for building innovative solutions. With a strong
+                            foundation in modern development practices, I strive to create high-quality applications
+                            that solve real-world problems.</p>
+                        <p>My approach combines technical expertise with a keen eye for design, ensuring that every
+                            project not only functions perfectly but also provides an exceptional user experience.</p>
+
+                        <div class="skills-container mt-4">
+                            <h3>Core Skills</h3>
+                            <div class="skills-grid">
+                                <span class="skill-tag">Web Development</span>
+                                <span class="skill-tag">UI/UX Design</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">CSS/SCSS</span>
+                                <span class="skill-tag">Responsive Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="page-section">
+            <div class="section-container">
+                <h2 class="section-title fade-up">Featured Projects<span class="dot">.</span></h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card fade-up">
+                        <div class="project-image"
+                            style="background: linear-gradient(45deg, var(--bg-surface), var(--primary-dark))">
+                            <span class="material-symbols-outlined project-icon">web</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>A full-featured modern e-commerce platform with seamless payment integration and dynamic
+                                inventory management.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                            </div>
+                            <a href="#" class="project-link">View Project <span
+                                    class="material-symbols-outlined">arrow_outward</span></a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card fade-up delay-1">
+                        <div class="project-image"
+                            style="background: linear-gradient(45deg, var(--bg-surface), var(--primary-dark))">
+                            <span class="material-symbols-outlined project-icon">monitoring</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Analytics Dashboard</h3>
+                            <p>Real-time data visualization dashboard for business intelligence, featuring interactive
+                                charts and reports.</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>D3.js</span>
+                            </div>
+                            <a href="#" class="project-link">View Project <span
+                                    class="material-symbols-outlined">arrow_outward</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="page-section">
+            <div class="section-container">
+                <h2 class="section-title fade-up">Education<span class="dot">.</span></h2>
+                <div class="timeline fade-up delay-1">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2019 - 2023</div>
+                            <h3>Bachelor of Technology</h3>
+                            <h4 class="timeline-subtitle">Computer Science & Engineering</h4>
+                            <p>Graduated with distinction. Specialized in software development and systems architecture.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2017 - 2019</div>
+                            <h3>Pre-University Education</h3>
+                            <h4 class="timeline-subtitle">Science (PCMC)</h4>
+                            <p>Strong foundation in Mathematics and Computer Sciences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certification Section -->
+        <section id="certification" class="page-section">
+            <div class="section-container">
+                <h2 class="section-title fade-up">Certifications<span class="dot">.</span></h2>
+                <p class="section-subtitle fade-up">Continuous learning and professional development.</p>
+
+                <div class="cert-grid fade-up delay-1">
+                    <!-- Cert 1 Placeholder -->
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <span class="material-symbols-outlined">workspace_premium</span>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Advanced Web Development</h3>
+                            <p class="cert-issuer">Udemy / Coursera</p>
+                        </div>
+                        <button class="btn btn-outline btn-sm view-cert-btn" data-cert="Placeholder for Certificate 1">
+                            View Certificate
+                        </button>
+                    </div>
+
+                    <!-- Cert 2 Placeholder -->
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <span class="material-symbols-outlined">workspace_premium</span>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Cloud Computing Basics</h3>
+                            <p class="cert-issuer">AWS / Google Cloud</p>
+                        </div>
+                        <button class="btn btn-outline btn-sm view-cert-btn" data-cert="Placeholder for Certificate 2">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section">
+            <div class="section-container">
+                <h2 class="section-title fade-up">Get In Touch<span class="dot">.</span></h2>
+                <div class="contact-wrapper fade-up delay-1">
+                    <div class="contact-info">
+                        <h3>Let's work together!</h3>
+                        <p>I'm currently available for new opportunities. Whether you have a question or just want to
+                            say hi, I'll try my best to get back to you!</p>
+
+                        <div class="contact-methods">
+                            <a href="mailto:monikags@example.com" class="contact-method">
+                                <div class="icon-wrapper"><span class="material-symbols-outlined">mail</span></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>Send me a message</p>
+                                </div>
+                            </a>
+                            <a href="resume.pdf" target="_blank" class="contact-method">
+                                <div class="icon-wrapper"><span class="material-symbols-outlined">description</span>
+                                </div>
+                                <div>
+                                    <h4>Resume</h4>
+                                    <p>View my resume</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form"
+                        onsubmit="event.preventDefault(); alert('Message sent successfully! (This is a demo)');">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Send Message <span
+                                class="material-symbols-outlined"
+                                style="font-size: 18px; margin-left: 8px;">send</span></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal"><span class="material-symbols-outlined">close</span></button>
+            <h3 id="modalCertTitle">Certificate View</h3>
+            <div class="cert-image-placeholder">
+                <span class="material-symbols-outlined" style="font-size: 64px; color: var(--text-muted)">image</span>
+                <p>Certificate image will be displayed here.</p>
+                <p class="text-sm mt-2">(You mentioned you will add them later)</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Monika GS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
